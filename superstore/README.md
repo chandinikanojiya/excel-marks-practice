@@ -16,3 +16,8 @@ Workbook: `tarin data.xlsx`
 I practiced:
 - TRIM and PROPER to clean customer names.
 - MONTH and YEAR to make order month and order year columns.
+
+## Sampledata practice
+Workbook: `Sampledata.xlsx`
+
+Additional sample data for Excel practice.
